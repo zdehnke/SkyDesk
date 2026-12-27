@@ -1,2 +1,2 @@
 # SkyDesk
-?
+This is my desk for Hack Club Advent day 5. It doesn't have a long commit history because I wasn't able to push from vs code even after hours of trying things, so I directly uploaded the foals instead. I asked in Advent-Support and got a response that this method is suboptimal, but acceptable if I can't push normally. I would really appreciate it if you accepted this submission even if the commit history is not what it should be.
